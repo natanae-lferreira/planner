@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section  id="inputItens" class="topo">
+            <h1>Minha Rotina</h1>
+            <article>
+                <input type="text" name="item" id="iten" placeholder="Item da agenda" required>
+                <input type="time" name="hours" id="horario" required>
+            </article>
+            <input type="submit" value="Enviar" class="enviar" id="sub">
+        </section>
+        <section id="manha" class="card">
+            <h2>&#127780;&#65039; Manhã</h2>
+            <div class="itens"></div>
+        </section>
+        <section id="tarde" class="card">
+            <h2>&#9728;&#65039; Tarde</h2>
+            <div class="itens"></div>
+        </section>
+        <section id="noite" class="card">
+            <h2>&#127769; Noite</h2>
+            <div class="itens"></div>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
